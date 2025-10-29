@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark Jastine S. - E-commerce VA Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1F2937',
+                        light: '#F9FAFB'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-scroll {
+            background-color: rgba(59, 58, 58, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .skill-tag {
+            display: inline-block;
+            background: #E0E7FF;
+            color: #4F46E5;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            margin: 0.25rem;
+        }
+        .profile-header {
+            background: linear-gradient(rgba(79, 70, 229, 0.9), rgba(79, 70, 229, 0.8)), url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .certification-card {
+            border-left: 4px solid #4F46E5;
+            transition: all 0.3s ease;
+        }
+        .certification-card:hover {
+            border-left-color: #10B981;
+            transform: translateX(5px);
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Mark<span class="text-accent">J</span></a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-white hover:text-accent transition-colors">Home</a>
+                <a href="#services" class="text-white hover:text-accent transition-colors">Services</a>
+                <a href="#skills" class="text-white hover:text-accent transition-colors">Skills</a>
+                <a href="#portfolio" class="text-white hover:text-accent transition-colors">Portfolio</a>
+                <a href="#about" class="text-white hover:text-accent transition-colors">About</a>
+                <a href="#contact" class="text-white hover:text-accent transition-colors">Contact</a>
+            </div>
+            
+            <a href="#contact" class="bg-accent text-white px-6 py-2 rounded-lg font-medium hover:bg-yellow-600 transition-colors hidden md:block">
+                Hire Me
+            </a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-white text-xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-white absolute w-full left-0 top-full hidden shadow-lg">
+            <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <a href="#home" class="text-dark hover:text-primary py-2">Home</a>
+                <a href="#services" class="text-dark hover:text-primary py-2">Services</a>
+                <a href="#skills" class="text-dark hover:text-primary py-2">Skills</a>
+                <a href="#portfolio" class="text-dark hover:text-primary py-2">Portfolio</a>
+                <a href="#about" class="text-dark hover:text-primary py-2">About</a>
+                <a href="#contact" class="text-dark hover:text-primary py-2">Contact</a>
+                <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-lg font-medium text-center mt-2">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="profile-header min-h-screen flex items-center pt-16">
+        <div class="container mx-auto px-6 py-20">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-2/3 mb-10 md:mb-0">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                        <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                            Mark Jastine S.
+                        </h1>
+                        <div class="flex items-center mb-6">
+                            <div class="bg-accent text-white px-4 py-1 rounded-full font-semibold mr-4">
+                                $3.00/hr
+                            </div>
+                            <div class="text-white/90">
+                                <i class="fas fa-clock mr-1"></i> 30+ hrs/week
+                            </div>
+                        </div>
+                        <h2 class="text-2xl md:text-3xl font-semibold text-white mb-4">
+                            E-commerce Product Listing & Research Specialist 
+                            <!-- <span class="text-accent">😊</span> -->
+                        </h2>
+                        <p class="text-xl text-gray-200 mb-6">
+                            I'm an E-commerce Product Research and Listing Specialist experienced in eBay, Amazon, and Shopify. I help online sellers grow their businesses by discovering winning products, creating SEO-optimized listings, and enhancing product visibility through precise data and engaging visuals.
+                        </p>
+                        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                            <a href="#portfolio" class="bg-white text-primary px-8 py-3 rounded-lg font-semibold text-center hover:bg-gray-100 transition-colors">
+                                View My Work
+                            </a>
+                            <a href="#contact" class="bg-accent text-white px-8 py-3 rounded-lg font-semibold text-center hover:bg-yellow-600 transition-colors">
+                                Book a Call
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/3 flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 bg-white/10 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/20">
+                            <div class="w-56 h-56 bg-white/20 rounded-full flex items-center justify-center">
+                                <div class="w-48 h-48 bg-white/30 rounded-full flex items-center justify-center overflow-hidden">
+                                    <!-- Placeholder for your photo -->
+                                    <div class="w-full h-full bg-gray-200 flex items-center justify-center">
+                                        <i class="fas fa-user text-gray-400 text-5xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 bg-white rounded-lg shadow-lg p-3 w-40">
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-secondary rounded-full mr-2"></div>
+                                <p class="text-sm font-medium">Available Now</p>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 bg-white rounded-lg shadow-lg p-3 w-40">
+                            <div class="flex items-center">
+                                <i class="fas fa-globe text-primary mr-2"></i>
+                                <p class="text-sm font-medium">Remote Worker</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">My <span class="text-primary">Services</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive e-commerce support tailored to your business needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-light rounded-xl p-6 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-search-dollar text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Product Research</h3>
+                    <p class="text-gray-600 mb-4">Data-driven product discovery to identify winning products with high profit potential.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            Market trend analysis
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            Competitor research
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            Profitability assessment
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-light rounded-xl p-6 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-file-alt text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Product Listing</h3>
+                    <p class="text-gray-600 mb-4">SEO-optimized listings that convert browsers into buyers across multiple platforms.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            Title & description optimization
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            Keyword research & implementation
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            Platform-specific formatting
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-light rounded-xl p-6 card-hover border border-gray-100">
+                    <div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">E-commerce SEO</h3>
+                    <p class="text-gray-600 mb-4">Boost your product visibility and rankings with strategic SEO implementation.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            SEO competitor analysis
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            On-page optimization
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-secondary mr-2"></i>
+                            Performance tracking
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-flex items-center text-primary font-semibold hover:text-primary/80 transition-colors">
+                    <span>Discuss your specific needs</span>
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-light">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">My <span class="text-primary">Skills</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive skill set for e-commerce success</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Platform Skills -->
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold mb-6 text-primary border-b pb-2">Platform Expertise</h3>
+                    <div class="flex flex-wrap">
+                        <span class="skill-tag bg-blue-100 text-blue-800">Ebay Dropshipping</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Amazon</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Shopify</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Google Workspace</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">MS Office</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Figma</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Canva</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Chat gpt AI</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Deep Seek AI</span>
+                         <span class="skill-tag bg-blue-100 text-blue-800">Zoom</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Adobe Lightroom</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Helium 10</span>
+                         <span class="skill-tag bg-blue-100 text-blue-800">Zik Analytics</span>
+                        <span class="skill-tag bg-blue-100 text-blue-800">Helium 10</span>
+                    </div>
+                </div>
+                
+                <!-- Technical Skills -->
+                <div class="bg-white rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold mb-6 text-secondary border-b pb-2">Technical Skills</h3>
+                    <div class="flex flex-wrap">
+                        <span class="skill-tag bg-green-100 text-green-800">Product Listings</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Ecommerce SEO</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Product Research</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Title & Description Optimization</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Editing & Proofreading</span>
+                        <span class="skill-tag bg-green-100 text-green-800">SEO Competitor Analysis</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Quality Assurance</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Data Analytics</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Graphic Design</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Video Editing</span>
+                        <span class="skill-tag bg-green-100 text-green-800">Report Writing</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Languages -->
+            <div class="mt-8 bg-white rounded-xl p-6 shadow-sm max-w-2xl mx-auto">
+                <h3 class="text-xl font-semibold mb-6 text-accent border-b pb-2">Languages</h3>
+                <div class="flex flex-col md:flex-row justify-around items-center">
+                    <div class="text-center mb-4 md:mb-0">
+                        <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <span class="text-primary font-bold text-xl">EN</span>
+                        </div>
+                        <p class="font-medium">English</p>
+                        <p class="text-gray-600 text-sm">Conversational</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <span class="text-secondary font-bold text-xl">TL</span>
+                        </div>
+                        <p class="font-medium">Tagalog</p>
+                        <p class="text-gray-600 text-sm">Native or Bilingual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-padding bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">My <span class="text-primary">Portfolio</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Examples of my work and capabilities</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-light rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-gradient-to-r from-blue-400 to-purple-500 flex items-center justify-center">
+                        <i class="fas fa-tags text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Ebay Product Listing Optimization</h3>
+                        <p class="text-gray-600 mb-4">Transformed a client's eBay store with SEO-optimized listings, resulting in a 35% increase in conversion rates.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-primary/10 text-primary text-sm px-3 py-1 rounded-full">Ebay</span>
+                            <span class="bg-secondary/10 text-secondary text-sm px-3 py-1 rounded-full">SEO</span>
+                            <span class="bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">Dropshipping</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-light rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-gradient-to-r from-green-400 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-search text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Amazon Product Research</h3>
+                        <p class="text-gray-600 mb-4">Identified 12 high-potential products in the home & garden niche, with 3 becoming top sellers within 2 months.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-primary/10 text-primary text-sm px-3 py-1 rounded-full">Amazon</span>
+                            <span class="bg-secondary/10 text-secondary text-sm px-3 py-1 rounded-full">Product Research</span>
+                            <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full">Data Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-6">Interested in working together?</p>
+                <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors inline-flex items-center">
+                    <span>Start a Project</span>
+                    <i class="fas fa-rocket ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-start">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
+                            <div class="w-60 h-60 bg-white rounded-full flex items-center justify-center overflow-hidden">
+                                <!-- Placeholder for your photo -->
+                                <div class="w-full h-full bg-gray-200 flex items-center justify-center">
+                                    <i class="fas fa-user-graduate text-gray-400 text-5xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">About <span class="text-primary">Me</span></h2>
+                    <p class="text-gray-600 mb-6">
+                        I'm a dedicated E-commerce Product Research and Listing Specialist with experience across eBay, Amazon, and Shopify. 
+                        I help online sellers grow their businesses by discovering winning products, creating SEO-optimized listings, 
+                        and enhancing product visibility through precise data and engaging visuals.
+                    </p>
+                    
+                    <!-- Education Section -->
+                    <div class="mb-8 bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4 text-primary">Education</h3>
+                        <div class="flex items-start">
+                            <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                                <i class="fas fa-graduation-cap text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">Marinduque State University</h4>
+                                <p class="text-gray-600">Bachelor of Science in Information Technology, Software Development</p>
+                                <p class="text-gray-500">2021-2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications Section -->
+                    <div class="mb-8 bg-white rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4 text-secondary">Certifications</h3>
+                        
+                        <!-- Certification 1 -->
+                        <div class="certification-card bg-white p-4 rounded-lg mb-4 border-l-4 border-primary shadow-sm">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-semibold text-lg">Python Essentials 1</h4>
+                                <span class="bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">Verified by Creedly</span>
+                            </div>
+                            <p class="text-gray-600 mb-2">Algorithm Development, Python, Construction Document Preparation, Procedural Programming, Specifications</p>
+                            <div class="flex justify-between text-sm text-gray-500">
+                                <span>Provider: Cisco</span>
+                                <span>Issued: October 2024</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Certification 2 -->
+                        <div class="certification-card bg-white p-4 rounded-lg mb-4 border-l-4 border-secondary shadow-sm">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-semibold text-lg">Ecommerce VA Certificate</h4>
+                                <span class="bg-secondary/10 text-secondary text-xs px-2 py-1 rounded-full">Professional</span>
+                            </div>
+                            <p class="text-gray-600 mb-2">Comprehensive e-commerce virtual assistant training and certification</p>
+                            <div class="flex justify-between text-sm text-gray-500">
+                                <span>Provider: Va4Ecom</span>
+                                <span>Issued: October 2025</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Certification 3 -->
+                        <div class="certification-card bg-white p-4 rounded-lg border-l-4 border-accent shadow-sm">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-semibold text-lg">Data Analytics</h4>
+                                <span class="bg-accent/10 text-accent text-xs px-2 py-1 rounded-full">Google Certified</span>
+                            </div>
+                            <p class="text-gray-600 mb-2">Data analysis, visualization, and interpretation skills for business intelligence</p>
+                            <div class="flex justify-between text-sm text-gray-500">
+                                <span>Provider: Coursera Google</span>
+                                <span>Issued: September 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Availability -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-4">Availability</h3>
+                        <div class="flex items-center bg-white rounded-lg p-4 shadow-sm">
+                            <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                            <div>
+                                <p class="font-medium">More than 30 hrs/week</p>
+                                <p class="text-gray-600 text-sm">Fully available for new projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding gradient-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Let's <span class="text-accent">Work Together</span></h2>
+                <p class="text-gray-200 max-w-2xl mx-auto">Ready to boost your e-commerce business? Let's discuss how I can help.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 bg-primary text-white p-8">
+                        <h3 class="text-2xl font-semibold mb-6">Get In Touch</h3>
+                        
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-accent mr-4 text-xl"></i>
+                                <span>sienamarkjastine34@gmail.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-dollar-sign text-accent mr-4 text-xl"></i>
+                                <span>$3.00/hr (Introductory Rate)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-accent mr-4 text-xl"></i>
+                                <span>30+ hours/week available</span>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-6 border-t border-white/20">
+                            <h4 class="text-lg font-semibold mb-4">Why Work With Me?</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-accent mr-2 mt-1"></i>
+                                    <span>Proven expertise in eBay, Amazon & Shopify</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-accent mr-2 mt-1"></i>
+                                    <span>Data-driven product research</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-accent mr-2 mt-1"></i>
+                                    <span>SEO-optimized listings that convert</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-accent mr-2 mt-1"></i>
+                                    <span>Certified in Python & Data Analytics</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-1/2 p-8">
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                            </div>
+                            
+                            <div>
+                                <label for="platform" class="block text-gray-700 mb-2">Your E-commerce Platform</label>
+                                <select id="platform" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="">Select a platform</option>
+                                    <option value="ebay">eBay</option>
+                                    <option value="amazon">Amazon</option>
+                                    <option value="shopify">Shopify</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 mb-2">How Can I Help?</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell me about your e-commerce business and what you need help with..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold">Mark<span class="text-accent">J</span></a>
+                    <p class="text-gray-400 mt-2">E-commerce Product Listing & Research Specialist</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/jastine.siena.2024" target="_blank" 
+                    class="text-gray-400 hover:text-[#1877F2] transition-colors">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/Jastine-siena" target="_blank" 
+                    class="text-gray-400 hover:text-black transition-colors">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+
+                    <!-- Upwork -->
+                    <a href="https://www.upwork.com/freelancers/~012bbb5bad3f9de024" target="_blank" 
+                    class="text-gray-400 hover:text-[#6fda44] transition-colors">
+                        <i class="fas fa-briefcase text-xl"></i>
+                    </a>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>Mark Jastine Siena - E-commerce Virtual Assistant. Philippines</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scroll');
+                navbar.classList.remove('py-4');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('nav-scroll');
+                navbar.classList.remove('py-2');
+                navbar.classList.add('py-4');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
